@@ -2,6 +2,9 @@
 
 **A comprehensive, enterprise-grade voice assistant system powered by OpenAI's GPT-4 Realtime API, designed specifically for NPCL (Noida Power Corporation Limited) customer service with advanced real-time telephony integration.**
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2d908a84-7573-497f-8d2c-e66155ccc8fb" />
+
+
 ## ✨ **Project Overview**
 
 The NPCL Voice Assistant is a sophisticated, production-ready voice interaction system that combines cutting-edge AI technology with enterprise telephony infrastructure. It provides seamless voice-based customer support for power utility services through multiple interaction channels.
